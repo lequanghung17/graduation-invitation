@@ -467,16 +467,30 @@ body.is-open .gallery-strip {
 
   .invite-card {
     width: calc(100% - 24px);
-    padding: 20px;
+    padding: 18px;
+    background: linear-gradient(160deg, rgba(255, 251, 241, 0.64), rgba(255, 251, 241, 0.48));
+    backdrop-filter: blur(6px);
+    box-shadow: 0 16px 42px rgba(0, 0, 0, 0.22);
   }
 
   .invite-card h2 {
-    font-size: clamp(32px, 10vw, 40px);
+    font-size: clamp(31px, 9.4vw, 38px);
+  }
+
+  .salutation {
+    margin-bottom: 14px;
+    font-size: clamp(29px, 8.6vw, 40px);
+  }
+
+  .message {
+    margin: 22px 0 18px;
+    font-size: 16px;
   }
 
   .details div {
     grid-template-columns: 1fr;
     gap: 4px;
+    padding-top: 10px;
   }
 
   .details dd {
